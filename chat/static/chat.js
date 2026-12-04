@@ -11,7 +11,7 @@ function bubble(role, text) {
   const article = document.createElement('article');
   article.className = role;
   const label = document.createElement('strong');
-  label.textContent = role === 'user' ? 'You' : 'Everyday AI';
+  label.textContent = role === 'user' ? 'You' : 'Portfolio assistant';
   const body = document.createElement('div');
   body.textContent = text; // Never execute model/user HTML.
   article.append(label, body);

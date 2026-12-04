@@ -1,142 +1,30 @@
-# 👋 Hi, I'm Manoj Kumar Chintaparti
+# Manoj Kumar Chintaparti
 
-### Senior Backend/Fullstack Engineer | Python | FastAPI | Django | Kafka | GenAI | AI/ML
+Senior Backend Engineer in Hyderabad, India. My work spans Python services, Kafka-based systems, and applied machine learning. At Algoleap Technologies I tuned APIs and built a RAG agent for application support. At Ivycomptech I helped build gaming systems supporting more than 20,000 concurrent players.
 
-Welcome to my personal portfolio repository.
+[Portfolio](https://manoj543.github.io/) · [Résumé (PDF)](https://manoj543.github.io/assets/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/manoj-kumar-chintaparti-77bb6b12b)
 
-This repository hosts my GitHub Pages portfolio website, where I showcase my professional experience, technical skills, certifications, AI projects, and backend engineering work.
+## Selected work
 
-🌐 **Portfolio Website:** `https://manoj543.github.io/`
+| Project | What to inspect |
+| --- | --- |
+| [E-commerce policy assistant](https://github.com/manoj543/ecommerce-assistant) | Five sample policies indexed with MiniLM and Qdrant. Compare the matches for a damaged item, used shoes, and a question outside the corpus. [Recorded retrieval results](https://github.com/manoj543/ecommerce-assistant/blob/main/artifacts/search_examples.json) |
+| [SuperKart sales prediction](https://github.com/manoj543/SuperKartAdvancedMachineLearningOps) | An XGBoost model and shared preprocessor for store-level product sales. The recorded held-out test R² is 0.926. [Evaluation artifact](https://github.com/manoj543/SuperKartAdvancedMachineLearningOps/blob/main/artifacts/metrics.json) |
+| [Returns decision service](https://github.com/manoj543/returns-agent-service) | A LangGraph supervisor combines deterministic policy checks and customer-note triage before a reply agent drafts an answer. [Workflow implementation](https://github.com/manoj543/returns-agent-service/blob/main/returns_service/graph.py) |
+| [News article clustering](https://github.com/manoj543/NewsArticleCategorizationwithTransformers) | Five k-means clusters built from sentence embeddings and compared with human labels across 2,127 articles. [Evaluation notebook](https://github.com/manoj543/NewsArticleCategorizationwithTransformers/blob/main/News_Article_Categorization_Notebook.ipynb) |
+| [Machine failure prediction](https://github.com/manoj543/MachineFailurePredictionDemo) | A comparison of class weighting and decision-tree pruning, with recall as the priority for identifying failures. |
+| [Relay incident workspace](https://github.com/manoj543/relay-incident-workspace) | React, TypeScript, and FastAPI for on-call handoffs, including optimistic updates and stale-write protection. |
 
----
+## Run the portfolio locally
 
-## About Me
+This is a static GitHub Pages site. From the repository root, run the following command and open [localhost:8000](http://localhost:8000/).
 
-I am a **Senior Backend Engineer with 10 years of experience** building scalable backend systems and distributed applications.
+```sh
+python -m http.server 8000
+```
 
-My expertise includes designing high-performance REST APIs, event-driven microservices, cloud-ready backend architectures, and AI-powered applications using Python.
+The homepage, résumé, and retrieval examples work without an API key. Example questions, policy excerpts, and similarity scores on the homepage come from the e-commerce assistant’s recorded results. The [live portfolio assistant](https://manoj-ai-assistant.onrender.com/) serves its interface and API from the same origin. Its [FastAPI backend](https://github.com/manoj543/ai-assistant) lives in a separate repository.
 
-I enjoy solving large-scale engineering problems involving performance, scalability, reliability, and automation.
+Edit `index.html` for portfolio content and `style.css` for the layout. The résumé is at `assets/resume.pdf`. The legacy `/manoj-portfolio/` path redirects to the homepage, including query strings and section links for browsers with JavaScript.
 
----
-
-## Technical Skills
-
-### Backend Engineering
-
-* Python
-* FastAPI
-* Django
-* REST APIs
-* Microservices
-* Async Programming
-
-### Distributed Systems
-
-* Apache Kafka
-* Redis
-* NATS JetStream
-* RabbitMQ
-
-### Databases
-
-* MongoDB
-* MySQL
-* PostgreSQL
-
-### AI & Machine Learning
-
-* Generative AI
-* LLM Applications
-* LangChain
-* Prompt Engineering
-* Scikit-learn
-* Pandas
-* NumPy
-
-### Cloud & DevOps
-
-* Docker
-* GitHub Actions
-* CI/CD
-* Linux
-* Nginx
-
----
-
-## Portfolio Highlights
-
-This portfolio includes:
-
-* Professional Summary
-* Technical Skills
-* Work Experience
-* Featured Backend Projects
-* AI & Machine Learning Projects
-* Certifications
-* GitHub Projects
-* Resume Download
-* Contact Information
-
----
-
-## Featured Projects
-
-### AI Food Delivery Chatbot
-
-A conversational AI chatbot built using Large Language Models to assist users with food ordering, menu search, and recommendations.
-
-**Tech Stack:** Python, FastAPI, LLM, LangChain
-
----
-
-### Event Driven Notification Service
-
-Scalable notification platform using Kafka, Redis, and FastAPI supporting asynchronous processing and retry mechanisms.
-
-**Tech Stack:** Python, Kafka, Redis, FastAPI
-
----
-
-### Smart Task Management API
-
-A production-style backend service demonstrating authentication, CRUD APIs, caching, Docker deployment, and CI/CD workflows.
-
-**Tech Stack:** FastAPI, PostgreSQL, Redis, Docker
-
----
-
-## Certifications
-
-* PG Program in Artificial Intelligence & Machine Learning
-
-  * University of Texas at Austin
-  * Great Lakes Institute of Management
-
----
-
-## Experience Areas
-
-* Backend Architecture
-* REST API Development
-* Distributed Systems
-* Event Streaming
-* Performance Optimization
-* AI Integration
-* Production Support
-* Scalable System Design
-
----
-
-## Let's Connect
-
-
-[LinkedIn](https://www.linkedin.com/in/manoj-kumar-chintaparti-77bb6b12b)
-
-[GitHub Profile](https://github.com/manoj543)
-
-[Email Me](mailto:manojchintaparti@gmail.com)
-
-I'm currently open to Senior Backend Engineer, Python Backend Engineer, and AI/GenAI Engineering opportunities.
-
-⭐ If you find this portfolio useful, feel free to star the repository.
+DM Sans and Instrument Serif are self-hosted under the SIL Open Font License. Their licenses are included in `assets/fonts/`.
